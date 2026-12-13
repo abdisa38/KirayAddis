@@ -421,7 +421,7 @@ export default function SearchResults() {
           {/* Property Cards List */}
           {loading ? (
             <div style={{ padding: "40px", textAlign: "center", color: "#647d91" }}>
-              <p>Loading active properties from MongoDB Atlas...</p>
+              <p>Loading active properties...</p>
             </div>
           ) : homesList.length === 0 ? (
             <div style={{ background: "#ffffff", padding: "48px", borderRadius: "12px", textAlign: "center", border: "1px solid #e1e9ed" }}>

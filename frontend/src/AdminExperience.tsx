@@ -198,7 +198,7 @@ export default function AdminExperience() {
                 </span>
               </div>
               <p style={{ margin: "4px 0 0", fontSize: "12px", color: "#c2d6e4" }}>
-                System Status: <b>Online</b> · Database: <b>MongoDB Atlas</b> · Addis Ababa Marketplace Active
+                System Status: <b>Online</b> · Data services: <b>Operational</b> · Addis Ababa Marketplace Active
               </p>
             </div>
           </div>
@@ -311,7 +311,7 @@ export default function AdminExperience() {
                 </span>
                 <h2 style={{ fontSize: "28px", color: "#0d345b", margin: "6px 0 2px" }}>{propertiesList.length}</h2>
                 <small style={{ color: "#0b8879", fontSize: "10px", fontWeight: 700 }}>
-                  ● {kpis.availableProperties} Active in Atlas
+                  ● {kpis.availableProperties} Active listings
                 </small>
               </div>
 

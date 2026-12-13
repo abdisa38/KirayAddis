@@ -81,7 +81,7 @@ app.get("/", (req: Request, res: Response) => {
         <div class="card">
           <span class="badge">● Backend API Live & Connected</span>
           <h1>Addis Kiray REST API</h1>
-          <p>The backend service for Addis Kiray is operational and connected to MongoDB Atlas.</p>
+          <p>The backend service for Addis Kiray is operational and ready to serve API requests.</p>
           <p style="font-size: 12px; color: #738b9c;">This server provides REST APIs for the React frontend on Vercel.</p>
           <div class="links">
             <a href="/api/health">Check API Health</a>

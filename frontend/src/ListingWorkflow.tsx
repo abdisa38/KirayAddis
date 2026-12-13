@@ -241,7 +241,7 @@ export default function ListingWorkflow() {
           <span>
             <Icon name="check" />
           </span>
-          <p className="eyebrow">LISTING PUBLISHED IN MONGODB ATLAS</p>
+          <p className="eyebrow">LISTING PUBLISHED</p>
           <h1>
             Your property is ready
             <br />
@@ -298,7 +298,7 @@ export default function ListingWorkflow() {
       <header>
         <Logo to="/" />
         <div>
-          <span>Saved automatically in Atlas</span>
+          <span>Listing details saved</span>
           <Link to="/landlord">Exit</Link>
         </div>
       </header>
@@ -682,7 +682,7 @@ export default function ListingWorkflow() {
               </span>
               <h2 style={{ fontSize: "18px", color: "#11355b" }}>Ready for verification</h2>
               <p style={{ fontSize: "13px", color: "#5d788c", maxWidth: "480px", margin: "8px auto 20px" }}>
-                Your listing will be submitted to the Admin Moderation Queue in MongoDB Atlas with a "Pending" verification status. Once approved, it receives the "Verified Property" badge.
+                Your listing will be submitted to the Admin Moderation Queue with a "Pending" verification status. Once approved, it receives the "Verified Property" badge.
               </p>
             </div>
           )}
@@ -695,7 +695,7 @@ export default function ListingWorkflow() {
                 <h2 style={{ fontSize: "18px", color: "#11355b", margin: 0 }}>Ready to Publish</h2>
               </div>
               <p style={{ fontSize: "13px", color: "#516d80", margin: "0 0 14px" }}>
-                Your listing will immediately be saved to the live MongoDB Atlas database and become discoverable by renters across Addis Ababa.
+                Your listing will be saved to Addis Kiray and become discoverable by renters across Addis Ababa.
               </p>
               <div style={{ display: "flex", flexDirection: "column", gap: "6px", fontSize: "12px", color: "#0b8879", fontWeight: 700 }}>
                 <span>✓ Property details & pricing complete</span>
@@ -715,7 +715,7 @@ export default function ListingWorkflow() {
             </button>
             <button onClick={next} type="button" disabled={isSubmitting}>
               {isSubmitting
-                ? "Publishing to Atlas..."
+                ? "Publishing..."
                 : step === steps.length - 1
                 ? "Publish Property to Live Marketplace"
                 : "Continue"}{" "}

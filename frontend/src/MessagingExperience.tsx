@@ -485,7 +485,7 @@ export default function MessagingExperience() {
               View full listing
             </button>
             <p className="safety" style={{ marginTop: "16px", fontSize: "11px", color: "#647f92" }}>
-              Messages stay securely connected to this property in MongoDB Atlas. Never share financial passwords or off-platform payment codes.
+              Messages stay securely connected to this property. Never share financial passwords or off-platform payment codes.
             </p>
           </aside>
         )}
